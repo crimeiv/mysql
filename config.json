@@ -1,1 +1,9 @@
-{}
+{
+  "db": {
+    "host": "db",
+    "username": "gtac_user",
+    "password": "example_user_password",
+    "database": "gtac_db",
+    "port": 3306
+  }
+}
